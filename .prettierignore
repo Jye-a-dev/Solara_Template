@@ -1,0 +1,6 @@
+.venv/
+dist/
+node_modules/
+public/assets/tailwind.css
+uv.lock
+package-lock.json

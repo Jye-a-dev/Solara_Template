@@ -1,0 +1,1 @@
+"""Global application type definitions."""

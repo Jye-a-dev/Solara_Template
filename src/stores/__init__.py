@@ -1,0 +1,1 @@
+"""Global reactive application stores."""

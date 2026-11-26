@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+
+# Node
+node_modules/
+
+# Generated assets
+public/assets/tailwind.css
+!public/assets/.gitkeep
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
